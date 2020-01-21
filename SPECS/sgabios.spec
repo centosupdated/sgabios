@@ -9,7 +9,7 @@
 Name:           sgabios
 Epoch:          1
 Version:        0.%{date}git
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Serial graphics BIOS option rom
 
 Group:          Applications/Emulators
@@ -89,6 +89,11 @@ install -m 0644 sgabios.bin $RPM_BUILD_ROOT%{_datadir}/sgabios
 
 
 %changelog
+* Fri Jun 28 2019 Danilo de Paula <ddepaula@redhat.com> - 1:0.20170427git-3
+- Rebuild all virt packages to fix RHEL's upgrade path
+- Resolves: rhbz#1695587
+  (Ensure modular RPM upgrade path)
+
 * Wed Jun 27 2018 Danilo de Paula <ddepaula@redhat.com> - 1:0.20170427git-2
 - Trigger a new sgabios build
 
